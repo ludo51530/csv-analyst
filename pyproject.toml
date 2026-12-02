@@ -1,0 +1,9 @@
+[project]
+name = "csv-analyst-agent"
+version = "0.1.0"
+description = "Agent analyste de données conversationnel : CSV Google Drive, outils fixes, sans exécution de code arbitraire"
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-agents>=1.1.2,<1.2",
+    "pandas>=2.2",
+]
